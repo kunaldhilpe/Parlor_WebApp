@@ -77,9 +77,9 @@ export const salonData = {
       banner: "https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=800&q=80",
       description: "Designer nail art and luxury manicure experiences.",
       services: [
-        { id: "NA001", name: "Luxury Gel Nails", price: 3200, duration: "90 mins", rating: 4.9, image: "https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=400&q=80", specialist: "Nikita Roy", bookings: 920, availability: true },
-        { id: "NA002", name: "Bridal Nail Extensions", price: 5500, duration: "2 hrs", rating: 5.0, image: "https://images.unsplash.com/photo-1604902396830-aca29e19b067?w=400&q=80", specialist: "Mia Fernandes", bookings: 670, availability: true },
-        { id: "NA003", name: "Chrome Nail Art", price: 2800, duration: "70 mins", rating: 4.7, image: "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=400&q=80", specialist: "Ananya Patel", bookings: 530, availability: true },
+        { id: "NA001", name: "Luxury Gel Nails", price: 5, duration: "90 mins", rating: 4.9, image: "https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=400&q=80", specialist: "Nikita Roy", bookings: 920, availability: true },
+        { id: "NA002", name: "Bridal Nail Extensions", price: 2, duration: "2 hrs", rating: 5.0, image: "https://images.unsplash.com/photo-1604902396830-aca29e19b067?w=400&q=80", specialist: "Mia Fernandes", bookings: 670, availability: true },
+        { id: "NA003", name: "Chrome Nail Art", price: 3, duration: "70 mins", rating: 4.7, image: "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=400&q=80", specialist: "Ananya Patel", bookings: 530, availability: true },
       ],
     },
     {
@@ -87,10 +87,10 @@ export const salonData = {
       banner: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80",
       description: "Premium hair styling, spa and color treatments.",
       services: [
-        { id: "HS001", name: "Hair Cut & Styling", price: 1500, duration: "60 mins", rating: 4.9, image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&q=80", specialist: "Rhea Kapoor", bookings: 2300, availability: true },
-        { id: "HS002", name: "Keratin Treatment", price: 7500, duration: "3 hrs", rating: 4.8, image: "https://images.unsplash.com/photo-1562322140-8baeececf3df?w=400&q=80", specialist: "Sana Mehra", bookings: 820, availability: true },
-        { id: "HS003", name: "Global Hair Color", price: 6500, duration: "2 hrs", rating: 4.7, image: "https://images.unsplash.com/photo-1519415943484-9fa1873496d4?w=400&q=80", specialist: "Ayesha Khan", bookings: 1230, availability: false },
-        { id: "HS004", name: "Hair Spa Therapy", price: 2200, duration: "75 mins", rating: 4.9, image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&q=80", specialist: "Priya Sharma", bookings: 1890, availability: true },
+        { id: "HS001", name: "Hair Cut & Styling", price: 15, duration: "60 mins", rating: 4.9, image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&q=80", specialist: "Rhea Kapoor", bookings: 2300, availability: true },
+        { id: "HS002", name: "Keratin Treatment", price: 5, duration: "3 hrs", rating: 4.8, image: "https://images.unsplash.com/photo-1562322140-8baeececf3df?w=400&q=80", specialist: "Sana Mehra", bookings: 10, availability: true },
+        { id: "HS003", name: "Global Hair Color", price: 60, duration: "2 hrs", rating: 4.7, image: "https://images.unsplash.com/photo-1519415943484-9fa1873496d4?w=400&q=80", specialist: "Ayesha Khan", bookings: 1230, availability: false },
+        { id: "HS004", name: "Hair Spa Therapy", price: 20, duration: "75 mins", rating: 4.9, image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&q=80", specialist: "Priya Sharma", bookings: 1890, availability: true },
       ],
     },
     {
@@ -98,9 +98,9 @@ export const salonData = {
       banner: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800&q=80",
       description: "Celebrity makeup artists and bridal makeover experiences.",
       services: [
-        { id: "MU001", name: "HD Bridal Makeup", price: 18000, duration: "4 hrs", rating: 5.0, image: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&q=80", specialist: "Simran Arora", bookings: 410, availability: true },
-        { id: "MU002", name: "Airbrush Makeup", price: 14500, duration: "3 hrs", rating: 4.8, image: "https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=400&q=80", specialist: "Kritika Jain", bookings: 370, availability: true },
-        { id: "MU003", name: "Party Glam Makeup", price: 5500, duration: "90 mins", rating: 4.9, image: "https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?w=400&q=80", specialist: "Riya Dsouza", bookings: 920, availability: false },
+        { id: "MU001", name: "HD Bridal Makeup", price: 100, duration: "4 hrs", rating: 5.0, image: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&q=80", specialist: "Simran Arora", bookings: 410, availability: true },
+        { id: "MU002", name: "Airbrush Makeup", price: 100, duration: "3 hrs", rating: 4.8, image: "https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=400&q=80", specialist: "Kritika Jain", bookings: 370, availability: true },
+        { id: "MU003", name: "Party Glam Makeup", price: 50, duration: "90 mins", rating: 4.9, image: "https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?w=400&q=80", specialist: "Riya Dsouza", bookings: 920, availability: false },
       ],
     },
     {
@@ -108,9 +108,9 @@ export const salonData = {
       banner: "https://images.unsplash.com/photo-1552693673-1bf958298935?w=800&q=80",
       description: "Facials, waxing, threading and complete beauty care.",
       services: [
-        { id: "BP001", name: "Gold Facial Therapy", price: 3500, duration: "75 mins", rating: 4.8, image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400&q=80", specialist: "Neha Bhatia", bookings: 1280, availability: true },
-        { id: "BP002", name: "Organic Cleanup", price: 1800, duration: "45 mins", rating: 4.7, image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&q=80", specialist: "Shweta Rao", bookings: 950, availability: true },
-        { id: "BP003", name: "Full Body Waxing", price: 2700, duration: "90 mins", rating: 4.6, image: "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=400&q=80", specialist: "Megha Soni", bookings: 720, availability: true },
+        { id: "BP001", name: "Gold Facial Therapy", price: 30, duration: "75 mins", rating: 4.8, image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400&q=80", specialist: "Neha Bhatia", bookings: 1280, availability: true },
+        { id: "BP002", name: "Organic Cleanup", price: 10, duration: "45 mins", rating: 4.7, image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&q=80", specialist: "Shweta Rao", bookings: 950, availability: true },
+        { id: "BP003", name: "Full Body Waxing", price: 20, duration: "90 mins", rating: 4.6, image: "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=400&q=80", specialist: "Megha Soni", bookings: 720, availability: true },
       ],
     },
   ],
