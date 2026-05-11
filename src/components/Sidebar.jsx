@@ -135,7 +135,7 @@ export default function Sidebar({
               boxShadow: "0 10px 30px rgba(200,155,109,0.35)",
             }}
           >
-            V
+            K
           </Avatar>
 
           <Box>
@@ -149,7 +149,7 @@ export default function Sidebar({
                 fontFamily: "'Cormorant Garamond', serif",
               }}
             >
-              Veloura Luxe
+                Kunal Dhilpe      
             </Typography>
           </Box>
         </Box>

@@ -122,19 +122,21 @@ export function ServiceDetailDrawer({ open, service, onClose, categoryName }) {
   const dates = ['Today', 'Tomorrow', 'Wed, 14 May', 'Thu, 15 May', 'Fri, 16 May'];
   const times = ["10:00 AM", "11:00 AM", "12:00 PM", "1:00 PM", "2:00 PM", "3:00 PM", "4:00 PM", "5:00 PM", "6:00 PM"];
 
-  // const handlePayment = (service) => {
-  //   const paymentData = {
-  //     pa: '9082868493@ptyes',
-  //     pn: 'Kunal Dhilpe',
-  //     am: service.price,
-  //     cu: 'INR',
-  //     tn: `Booking for ${service.name}`
-  //   };
+  const handlePayment = (service) => {
+    console.log(service);
+    
+    const paymentData = {
+      pa: '9082868493@ptyes',
+      pn: 'Kunal Dhilpe',
+      am: service.price,
+      cu: 'INR',
+      tn: `Booking for ${service.name}`
+    };
 
-  //   const query = new URLSearchParams(paymentData).toString();
+    const query = new URLSearchParams(paymentData).toString();
 
-  //   window.open(`upi://pay?${query}`, '_self');
-  // };
+    window.open(`upi://pay?${query}`, '_self');
+  };
 
   /* shared gold chip style */
   const goldChip = (active) => ({
@@ -365,10 +367,10 @@ export function ServiceDetailDrawer({ open, service, onClose, categoryName }) {
                   fullWidth
                   variant="contained"
                   disabled={!selectedDate || !selectedTime}
-                  // onClick={(e) => {
-                  //   e.stopPropagation();
-                  //   handlePayment(service);
-                  // }}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    handlePayment(service);
+                  }}
                   sx={{
                     bgcolor: '#C89B6D',
                     color: '#000',
